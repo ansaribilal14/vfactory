@@ -1,7 +1,6 @@
 # vfactory — topic → full video, one command
 
-Hosted at **github.com/ansaribilal14/vfactory** (rehosted after the
-superz1402 suspension; see AGENT.md for the full operating contract).
+Hosted at **github.com/ansaribilal14/vfactory**. **Canonical copy: [superz1402/vfactory](https://github.com/superz1402/vfactory)**; this repo is the rehost made while that account was suspended. See AGENT.md for the full operating contract.
 
 Send a topic. Get a finished video — research, script, narration, visuals,
 score, render, delivery. Fully autonomous.
